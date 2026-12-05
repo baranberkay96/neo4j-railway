@@ -1,5 +1,5 @@
 {
-  "name": "Neo4j 5.26 LTS Community",
+  "name": "Neo4j Community Graph Database",
   "description": "Graph database with Browser over HTTPS, Bolt via TCP proxy, daily backups",
   "category": "Storage",
   "tags": [
@@ -208,5 +208,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Neo4j 5.26 LTS Community"
 }

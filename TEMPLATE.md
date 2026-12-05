@@ -1,6 +1,6 @@
-# Neo4j 5.26 LTS Community: composer spec
+# Neo4j Community Graph Database: composer spec
 
-Listing name: **Neo4j 5.26 LTS Community**
+Listing name: **Neo4j Community Graph Database**
 Description (73 chars): Graph database with Browser over HTTPS, Bolt via TCP proxy, daily backups
 Category: Storage. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/neo4j.svg`
 Repository: `baranberkay96/neo4j-railway` (this folder is the repo root).
